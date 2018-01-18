@@ -9,7 +9,7 @@ The above runs `init()` function, which runs `geth()` and starts node.
 
 ### Geth p2p:
 
-Implemented Kademlia operations:
+Kademlia operations:
  - **PING** in `p2p/discover/udp.go`
 ```go
 func (t *udp) ping(toid NodeID, toaddr *net.UDPAddr)
