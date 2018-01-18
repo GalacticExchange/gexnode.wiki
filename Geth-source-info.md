@@ -1,4 +1,4 @@
-Geth entrypoint:
+### Geth entrypoint:
 
 `cmd/geth/main.go`
 
@@ -7,7 +7,7 @@ func main()
 ```
 The above runs `init()` function, which runs `geth()` and starts node.
 
-Geth p2p:
+### Geth p2p:
 
 Implemented Kademlia operations:
  - **PING** in `p2p/discover/udp.go`
