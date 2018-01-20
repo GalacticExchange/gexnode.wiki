@@ -1,3 +1,5 @@
+[Python eth client](https://github.com/ethereum/pyethapp)
+
 Todo:
  - Disable mining(?)
  - Add custom RPC
